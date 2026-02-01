@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Consulting - Cutting Edge AI Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="dark-header">
+        <div class="dark-logo-text">AI Consulting</div>
+        <nav class="dark-nav" id="mainNav">
+            <a href="#home" class="dark-nav-link active">Home</a>
+            <a href="#services" class="dark-nav-link">Services</a>
+            <a href="#about" class="dark-nav-link">About</a>
+            <a href="#resources" class="dark-nav-link">Resources</a>
+            <a href="#contact" class="dark-nav-link">Contact</a>
+        </nav>
+        <button class="btn-primary" onclick="scrollToContact()">Let's Talk</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-content">
+            <div class="hero-left">
+                <div class="hero-badge">AI-POWERED INNOVATION</div>
+                <h1 class="hero-heading">Cutting Edge AI Solutions</h1>
+                <p class="hero-paragraph">
+                    Transform your business with custom artificial intelligence solutions. 
+                    We help enterprises harness the power of AI to drive growth, efficiency, 
+                    and innovation in the digital age.
+                </p>
+                <button class="btn-primary hero-cta" onclick="scrollToContact()">
+                    Free Consultation
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="hero-center">
+                <div class="hero-image-container">
+                    <img 
+                        src="https://images.unsplash.com/photo-1764336312138-14a5368a6cd3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwyfHxmdXR1cmlzdGljJTIwQUklMjBoZWFkfGVufDB8fHx8MTc2OTk2OTkwM3ww&ixlib=rb-4.1.0&q=85"
+                        alt="AI Technology"
+                        class="hero-image"
+                    />
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="review-card">
+                    <div class="review-play-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                        </svg>
+                    </div>
+                    <div class="review-rating">
+                        <span class="review-stars">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                        </span>
+                        <span class="review-score">5/5</span>
+                    </div>
+                    <p class="review-text">Customer Reviews</p>
+                    <p class="review-count">1,000+ Satisfied Clients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="section-header">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive AI solutions tailored to your business needs</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🎯</div>
+                <h3 class="service-title">AI Strategy Consulting</h3>
+                <p class="service-description">Transform your business with custom AI roadmaps tailored to your industry and goals.</p>
+                <div class="service-check">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00FFD1" stroke-width="2">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span>Enterprise Ready</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🤖</div>
+                <h3 class="service-title">Machine Learning Solutions</h3>
+                <p class="service-description">Deploy powerful ML models that drive insights and automate complex decision-making.</p>
+                <div class="service-check">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00FFD1" stroke-width="2">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span>Enterprise Ready</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">⚡</div>
+                <h3 class="service-title">AI Integration</h3>
+                <p class="service-description">Seamlessly integrate AI capabilities into your existing workflows and systems.</p>
+                <div class="service-check">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00FFD1" stroke-width="2">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span>Enterprise Ready</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3 class="service-title">Data Analytics & Insights</h3>
+                <p class="service-description">Turn raw data into actionable intelligence with advanced analytics and visualization.</p>
+                <div class="service-check">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00FFD1" stroke-width="2">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span>Enterprise Ready</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="section-header">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <p class="section-subtitle">Trusted by industry leaders worldwide</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                </div>
+                <p class="testimonial-content">Their AI solutions transformed our operations, reducing costs by 40% while improving accuracy.</p>
+                <div class="testimonial-author">
+                    <p class="author-name">Sarah Johnson</p>
+                    <p class="author-role">CEO, TechCorp</p>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                </div>
+                <p class="testimonial-content">Exceptional expertise in machine learning. They delivered beyond our expectations.</p>
+                <div class="testimonial-author">
+                    <p class="author-name">Michael Chen</p>
+                    <p class="author-role">CTO, DataFlow Inc</p>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#00FFD1">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                </div>
+                <p class="testimonial-content">Professional team that truly understands AI implementation at scale. Highly recommend.</p>
+                <div class="testimonial-author">
+                    <p class="author-name">Emily Rodriguez</p>
+                    <p class="author-role">VP Operations, InnovateLab</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2 class="contact-title">Get Started Today</h2>
+                <p class="contact-description">
+                    Ready to transform your business with AI? Let's discuss how we can help 
+                    you achieve your goals with cutting-edge AI solutions.
+                </p>
+                <div class="contact-benefits">
+                    <div class="benefit-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00FFD1" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Free initial consultation</span>
+                    </div>
+                    <div class="benefit-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00FFD1" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Custom AI roadmap</span>
+                    </div>
+                    <div class="benefit-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00FFD1" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Proven track record</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            class="form-input"
+                            placeholder="Your full name"
+                            required
+                        />
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            class="form-input"
+                            placeholder="your.email@company.com"
+                            required
+                        />
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            class="form-textarea"
+                            placeholder="Tell us about your project..."
+                            rows="4"
+                            required
+                        ></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary w-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="footer-logo">AI Consulting</div>
+                <p class="footer-tagline">Empowering businesses with intelligent solutions</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4 class="footer-heading">Company</h4>
+                    <a href="#about" class="footer-link">About Us</a>
+                    <a href="#services" class="footer-link">Services</a>
+                    <a href="#contact" class="footer-link">Contact</a>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading">Resources</h4>
+                    <a href="#blog" class="footer-link">Blog</a>
+                    <a href="#case-studies" class="footer-link">Case Studies</a>
+                    <a href="#docs" class="footer-link">Documentation</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 AI Consulting. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
